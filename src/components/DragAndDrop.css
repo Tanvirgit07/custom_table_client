@@ -1,0 +1,74 @@
+/* .container {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    max-width: 600px;
+    margin: 0 auto;
+    background-color: #f9f9f9;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  .tshirt-container {
+    position: relative;
+    display: inline-block;
+    width: 100%;
+    max-width: 500px;
+    margin: 20px 0;
+  }
+  
+  .tshirt-image {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  .logo {
+    position: absolute;
+    cursor: move;
+    user-select: none;
+  }
+  
+  .upload-button,
+  .generate-button {
+    background-color: #4caf50;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10px;
+    width: 100%;
+    max-width: 200px;
+    display: block;
+    font-size: 16px;
+  }
+  
+  .upload-button:hover,
+  .generate-button:hover {
+    background-color: #45a049;
+  }
+  
+  .resize-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+  }
+  
+  .resize-input {
+    width: 80%;
+  }
+  
+  .final-image-container {
+    margin-top: 20px;
+    text-align: center;
+  }
+  
+  .final-image {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+   */
